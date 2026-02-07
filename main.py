@@ -1,0 +1,5 @@
+import veletlen
+
+veletlen.teljes()
+
+
